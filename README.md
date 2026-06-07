@@ -52,5 +52,7 @@ npm run dev
 ## Author
 
 Erika Elliyyin (053527931)
+
 Universitas Terbuka
+
 Mata Kuliah: Pemrograman Berbasis Perangkat Bergerak
